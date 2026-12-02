@@ -9,13 +9,13 @@
 Summary:	MuPDF - lightweight PDF, XPS and CBZ viewer and parser/rendering library
 Summary(pl.UTF-8):	MuPDF - lekka przeglądarka PDF, XPS, CBZ
 Name:		mupdf
-Version:	1.28.5
+Version:	1.28.7
 Release:	1
 License:	AGPL v3+
 Group:		Applications/Text
 #Source0Download: https://www.mupdf.com/releases?product=MuPDF, also https://github.com/ArtifexSoftware/mupdf-downloads/releases
 Source0:	https://www.mupdf.com/downloads/archive/%{name}-%{version}-source.tar.lz
-# Source0-md5:	ba05cb5ccb5bd0d5c34ba91c8c7c41e3
+# Source0-md5:	2d5423d054c638750f8b83d261c99064
 Patch0:		%{name}-flags.patch
 Patch1:		%{name}-system-zxing.patch
 URL:		https://www.mupdf.com/
@@ -27,7 +27,7 @@ BuildRequires:	gumbo-parser-devel >= 0.10.1
 BuildRequires:	harfbuzz-devel >= 13.0.1
 BuildRequires:	jbig2dec-devel >= 0.20
 %{?with_libarchive:BuildRequires:	libarchive-devel}
-BuildRequires:	libbrotli-devel >= 1.2.0
+BuildRequires:	libbrotli-devel >= 1.2.1
 %{?with_tesseract:BuildRequires:	leptonlib-devel >= 1.87.0}
 BuildRequires:	libjpeg-devel
 BuildRequires:	libstdc++-devel
@@ -73,7 +73,7 @@ Requires:	gumbo-parser >= 0.10.1
 Requires:	harfbuzz >= 13.0.1
 Requires:	jbig2dec >= 0.20
 %{?with_tesseract:Requires:	leptonlib >= 1.87.0}
-Requires:	libbrotli >= 1.2.0
+Requires:	libbrotli >= 1.2.1
 Requires:	mujs >= 1.3.8
 Requires:	openjpeg2 >= 2.5.4
 Requires:	openssl >= 1.1.0
@@ -97,7 +97,7 @@ Requires:	freetype-devel >= 1:2.14.3
 Requires:	jbig2dec-devel >= 0.20
 %{?with_tesseract:Requires:	leptonlib-devel >= 1.87.0}
 %{?with_libarchive:Requires:	libarchive-devel}
-Requires:	libbrotli-devel >= 1.2.0
+Requires:	libbrotli-devel >= 1.2.1
 Requires:	libjpeg-devel
 Requires:	libstdc++-devel
 Requires:	mujs-devel >= 1.3.8
@@ -144,7 +144,7 @@ Dokumentacja API biblioteki MuPDF.
 %patch -P1 -p1
 
 # use system libs instead:
-# brotli 1.2.0
+# brotli 1.2.1
 # curl 7.66.0
 # freetype 2.14.3
 # gumbo-parser 0.10.1
